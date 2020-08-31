@@ -4,7 +4,9 @@ TinyPilot presents an interesting power challenge on the Raspberry Pi. TinyPilot
 
 If you choose to power your Raspberry Pi from an external power source, it's important to take precautions to ensure that you don't damage your Pi or the target machine's USB port.
 
-A computer's USB port also produces power. The risk arises from the fact that USB ports don't guarantee an exact voltage output. The USB power spec allows a voltage range of 4.4V and 5.25V.
+A computer's USB port also produces power. The risk arises from the fact that USB ports don't guarantee an exact voltage output. The USB power spec allows a voltage range of 4.4V and 5.25V. If the computer's USB port drops to just 4.9 V while the external power continues delivery 5.0 V, assuming a ~150mΩ resistance on the cable, that creates a 333 mA reverse current into the computer's USB port, potentially causing permanent damage. USB ports can deliver voltages as far as 850 mV apart and still be within spec, so the range of potential reverse current is quite large.
+
+Therefore, **we recommend against powering your TinyPilot device from an external source** unless you've put protections in place.
 
 ## Power/Data splitter
 

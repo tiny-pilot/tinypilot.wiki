@@ -1,5 +1,3 @@
-# Installation options
-
 ## Simple installation
 
 For a simple installation/upgrade of TinyPilot, see the [instructions in the main README](https://github.com/mtlynch/tinypilot/blob/master/README.md#simple-installation).

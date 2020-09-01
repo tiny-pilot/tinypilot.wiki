@@ -4,3 +4,4 @@
 
 * [Installation options](https://github.com/mtlynch/tinypilot/wiki/Installation-Options): Options for installing TinyPilot with advanced options, in developer mode, or via Ansible.
 * [Enable read-only filesystem](https://github.com/mtlynch/tinypilot/wiki/Enable-read-only-filesystem): Increase the lifetime of your microSD card by configuring your Pi with a read-only filesystem.
+* [HDMI Capture Devices](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices): An overview of HDMI capture devices and whether they work with TinyPilot.

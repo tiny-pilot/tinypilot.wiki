@@ -1,0 +1,43 @@
+## MacroSilicon MS2109 capture devices
+
+The MacroSilicon MS2109 is an inexpensive HDMI to USB converter chip that appeared on the market in early 2020. It's the chip inside most HDMI capture dongles.
+
+TinyPilot's settings are configured by default for compatibility with the MacroSilicon MS2109-based devices, so they should work out of the box.
+
+### Black aluminum case, uncabled
+
+![image](https://user-images.githubusercontent.com/7783288/91890861-187abf80-ec5e-11ea-971c-7c6ba9f9136e.png)
+
+**Status**: Tested compatible (@mtlynch)
+
+### Plastic case, cabled
+
+![image](https://user-images.githubusercontent.com/7783288/91890342-4f9ca100-ec5d-11ea-8678-4ca900a57f55.png)
+
+**Status**: Tested compatible (@mtlynch)
+
+**Notes**: It claims to be USB 3.0, but it's actually just [USB 2.0 painted blue](https://twitter.com/Ascii211/status/1273380591115911168).
+
+## Toshiba TC358743 capture devices
+
+The Toshiba TC358743 is a chip that connects to the Pi's CSI bridge. It's more expensive than the MS2109, but gives the user more flexibility.
+
+TinyPilot has been tested to work with TC358743-based chips, but it requires [manual tweaks to the installation options](https://github.com/mtlynch/tinypilot/wiki/Installation-Options#advanced-installation).
+
+### C779
+
+![image](https://user-images.githubusercontent.com/7783288/91890550-a6a27600-ec5d-11ea-8ca4-1be3ca7eac1f.png)
+
+**Status**: Tested compatible (@mtlynch)
+
+### Lusya HDMI to CSI-2 Adapter Board
+
+![image](https://user-images.githubusercontent.com/7783288/91890390-63e09e00-ec5d-11ea-9880-55852d5b3e54.png)
+
+**Status**: Untested
+
+### Auvidea B101 HDMI to CSI-2 Bridge
+
+![image](https://user-images.githubusercontent.com/7783288/91890480-8b376b00-ec5d-11ea-92b9-f11d61686ff8.png)
+
+**Status**: Untested

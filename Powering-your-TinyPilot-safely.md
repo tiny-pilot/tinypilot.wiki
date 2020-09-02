@@ -22,4 +22,4 @@ It's possible to run TinyPilot exclusively on the power from the target computer
 
 Still, it's preferable to run the Raspberry Pi with a full 3 Amp power source so that it operates as the manufacturer intended.
 
-The other downside of relying on power from the target computer is that some motherboards stop delivering power to USB ports when the machine is powered down. This would cause the Raspberry Pi device to unexpectedly lose power when it's target machine shuts off.
+The other downside of relying on power from the target computer is that some motherboards stop delivering power to USB ports when the machine is powered down. This would cause the Raspberry Pi device to unexpectedly lose power when its target machine shuts off.

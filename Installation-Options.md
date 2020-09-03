@@ -12,6 +12,8 @@ Possible variables are available in:
 * [uStreamer settings](https://github.com/mtlynch/ansible-role-ustreamer/blob/master/defaults/main.yml)
 * [nginx settings](https://github.com/geerlingguy/ansible-role-nginx/blob/master/defaults/main.yml)
 
+### Example: custom resolution and release version
+
 Here's an example that installs TinyPilot with a desired capture resolution of 1280x720 and chooses the 1.0.2 version of TinyPilot.
 
 ```bash
@@ -23,6 +25,25 @@ curl \
     bash - && \
   sudo reboot
 ```
+
+### Example: CSI to HDMI capture chip
+
+If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
+
+```bash
+# Clear any previous ustreamer builds
+sudo rm -rf /opt/ustreamer
+export TINYPILOT_INSTALL_VARS="ustreamer_encoder=omx ustreamer_format=uyvy ustreamer_workers=3 ustreamer_persistent=true ustreamer_use_dv_timings=true ustreamer_drop_same_frames=30"
+curl \
+  --silent \
+  --show-error \
+  https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
+    bash - && \
+  sudo reboot
+```
+
+
+### Making installation options permanent
 
 These settings apply to only the current shell session. If you'd like to apply these installation options on every update, add them to your `.bashrc` file:
 

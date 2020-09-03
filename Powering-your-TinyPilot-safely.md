@@ -12,9 +12,11 @@ Therefore, **we recommend against powering your TinyPilot device from an externa
 
 TinyPilot is in the process of manufacturing a custom power protector for the Raspberry Pi. It allows the Pi to maintain a data connection with the target computer while also preventing dangerous power backflow.
 
+[![image](https://user-images.githubusercontent.com/7783288/92042181-a9799580-ed47-11ea-9a61-f46cb3f69093.png)](https://tinypilotkvm.com/product/tinypilot-power-connector)
+
 It is on track to ship by mid-to-late September 2020.
 
-Starting in September, you'll be able to [pre-order from the TinyPilot website](https://tinypilotkvm.com/order).
+* [Pre-order](https://tinypilotkvm.com/product/tinypilot-power-connector).
 
 ## Running exclusively on USB power
 

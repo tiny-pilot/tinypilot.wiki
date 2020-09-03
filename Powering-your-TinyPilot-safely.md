@@ -16,7 +16,7 @@ TinyPilot is in the process of manufacturing a custom power protector for the Ra
 
 It is on track to ship by mid-to-late September 2020.
 
-* [Pre-order](https://tinypilotkvm.com/product/tinypilot-power-connector).
+* [Pre-order](https://tinypilotkvm.com/product/tinypilot-power-connector)
 
 ## Running exclusively on USB power
 

@@ -4,19 +4,27 @@ The MacroSilicon MS2109 is an inexpensive HDMI to USB converter chip that appear
 
 TinyPilot's settings are configured by default for compatibility with the MacroSilicon MS2109-based devices, so they should work out of the box.
 
-### Black aluminum case, uncabled
+### "HDMI Video Capture", Black aluminum case, uncabled
 
 ![image](https://user-images.githubusercontent.com/7783288/91890861-187abf80-ec5e-11ea-971c-7c6ba9f9136e.png)
 
 **Status**: Tested compatible (@mtlynch)
 
-### Plastic case, cabled
+### "HD VIDEO CAPTURE Live Streaming", Plastic case, cabled
 
 ![image](https://user-images.githubusercontent.com/7783288/91890342-4f9ca100-ec5d-11ea-8678-4ca900a57f55.png)
 
 **Status**: Tested compatible (@mtlynch)
 
 **Notes**: It claims to be USB 3.0, but it's actually just [USB 2.0 painted blue](https://twitter.com/Ascii211/status/1273380591115911168).
+
+### "HD Video Capture", Plastic case, cabled
+
+![image](https://user-images.githubusercontent.com/20259120/92639830-ab5dce80-f2dc-11ea-8f6c-88aecb99c162.jpg)
+
+**Status**: Tested compatible (@rvdwegen)
+
+**Notes**: Has a secondary Micro USB output and a physical switch to switch between the attached USB cable and Micro USB.
 
 ## Toshiba TC358743 capture devices
 

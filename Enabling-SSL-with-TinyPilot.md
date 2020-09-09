@@ -1,4 +1,4 @@
-**Important Note!** I'm not a network guy, I'm not a security guy, I'm not even a lunux guy! I pretty much just followed a recipe. 
+**Important Note!** I'm not a network guy, I'm not a security guy, I'm not even a linux guy! I pretty much just followed a recipe. 
 If better minds than mine notice anything amiss, hopefully they will correct it.
 
 **Important Note2** I quote Michael: "The one issue I see is that it requires manually editing nginx files. Those edits will get wiped out if the user uses the quick-install script to upgrade TinyPilot because TinyPilot expects to manage those files itself."

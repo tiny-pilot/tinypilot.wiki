@@ -33,18 +33,20 @@ Edit the configuration file
 > `$ sudo nano tinypilot.conf`
 
 add  the lines
-> `auth_basic           "KVM";`  
-> `auth_basic_user_file /etc/apache2/.htpasswd;`
+
+      auth_basic "KVM";  
+      auth_basic_user_file /etc/apache2/.htpasswd;
 
 to the server entry so it looks something like this
-> `server {`  
->     `listen 80 default_server;`  
->     `server_name tinypilot;`  
->     `root /opt/tinypilot;`  
->     `index index.html;`  
->     `auth_basic           "KVM";`  
->     `auth_basic_user_file /etc/apache2/.htpasswd;`  
->     `proxy_buffers 16 16k;`  
+
+      server {  
+           listen 80 default_server;  
+           server_name tinypilot;  
+           root /opt/tinypilot;  
+           index index.html;  
+           auth_basic "KVM";  
+           auth_basic_user_file /etc/apache2/.htpasswd;  
+           proxy_buffers 16 16k;  
 
 etc etc
 

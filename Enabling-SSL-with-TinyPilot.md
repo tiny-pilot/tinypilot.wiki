@@ -7,7 +7,9 @@ It may be an idea to backup those files somewhere after you edit them.
 
 The notes below are what worked for me and are mainly copied direct from https://www.techrepublic.com/article/how-to-enable-ssl-on-nginx/
 
-I’m assuming use of a self-signed certificate
+I'm asuming basic http authentication has already been implemented: https://github.com/mtlynch/tinypilot/wiki/Enabling-basic-htttp-authentication-with-TinyPilot
+
+I’m also assuming use of a self-signed certificate
 
 So, generate a self-signed certificate. 
 > `$ sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/ssl/private/nginx-selfsigned.key -out /etc/ssl/certs/nginx-selfsigned.crt`

@@ -5,40 +5,53 @@ If better minds than mine notice anything amiss, hopefully they will correct it.
   
 It may be an idea to backup those files somewhere after you edit them.
 
-The notes below are what worked for me and are mainly copied direct from https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/
+These instructions are based on the [Nginx official documentation](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-http-basic-authentication/)
 
 We need apache2-utils to create a password file
-> `$ apt-get install apache2-utils`
 
-Create a password file and a first user. Run the htpasswd utility with the -c flag (to create a new file), the file pathname as the first argument, and the username as the second argument:
+```bash
+sudo apt-get install -y apache2-utils
+```
 
-> `$ sudo htpasswd -c /etc/apache2/.htpasswd user1`
+Create a password file and a first user. Run the `htpasswd` utility with the `-c` flag (to create a new file), the file pathname as the first argument, and the username as the second argument:
+
+```bash
+sudo htpasswd -c /etc/apache2/.htpasswd user1
+```
 
 Press Enter and type the password for user1 at the prompts.
 
 If required, create additional user-password pairs. Omit the -c flag because the file already exists:
 
-> `$ sudo htpasswd /etc/apache2/.htpasswd user2`
+```bash
+htpasswd /etc/apache2/.htpasswd user2
+```
 
 You can confirm that the file contains paired usernames and encrypted passwords:
-> `$ cat /etc/apache2/.htpasswd`    
-`user1:$apr1$/woC1jnP$KAh0SsVn5qeSMjTtn0E9Q0`    
-`user2:$apr1$QdR8fNLT$vbCEEzDj7LyqCMyNpSoBh/`    
-`user3:$apr1$Mr5A0e.Uj39Hp5FfxRkneklXaMrr/` 
 
-Now update the website file to include the authentication
-> `$ cd /etc/nginx/sites-enabled/`
+```bash
+$ cat /etc/apache2/.htpasswd
+user1:$apr1$/woC1jnP$KAh0SsVn5qeSMjTtn0E9Q0
+user2:$apr1$QdR8fNLT$vbCEEzDj7LyqCMyNpSoBh/
+user3:$apr1$Mr5A0e.Uj39Hp5FfxRkneklXaMrr/
+```
 
-Edit the configuration file
-> `$ sudo nano tinypilot.conf`
+Now, update the website file to include the authentication:
+
+```bash
+sudo nano /etc/nginx/sites-enabled/tinypilot.conf
+```
 
 add  the lines
 
+```text
       auth_basic "KVM";  
       auth_basic_user_file /etc/apache2/.htpasswd;
+```
 
 to the server entry so it looks something like this
 
+```text
       server {  
            listen 80 default_server;  
            server_name tinypilot;  
@@ -47,10 +60,12 @@ to the server entry so it looks something like this
            auth_basic "KVM";  
            auth_basic_user_file /etc/apache2/.htpasswd;  
            proxy_buffers 16 16k;  
+```
 
-etc etc
+Restart nginx:
 
-restart nginx
-> `$ sudo systemctl restart nginx`
+```bash
+sudo systemctl restart nginx
+```
 
 If all goes according to plan, you will now have to provide username and password!

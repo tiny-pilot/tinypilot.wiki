@@ -1,0 +1,49 @@
+## Logs
+
+You can find logs for TinyPilot through the following commands:
+
+### Browser console logs
+
+If the TinyPilot web app is misbehaving, the first place to check is the JavaScript console. You can find this in most browsers by hitting F12 and selecting the "Console" tab.
+
+![image](https://user-images.githubusercontent.com/7783288/92540311-21e1ca00-f212-11ea-8fb6-b974195de0d4.png)
+
+### TinyPilot server
+
+TinyPilot runs on the device as a Python server. This app usually has the most instructive logs:
+
+```bash
+sudo journalctl -u tinypilot
+```
+
+### uStreamer
+
+TinyPilot uses [uStreamer](https://github.com/pikvm/ustreamer) for video streaming. Check logs here if you're having issues seeing the remote screen.
+
+```bash
+sudo journalctl -u tinypilot
+```
+
+### nginx
+
+TinyPilot uses nginx as a web frontend to manage incoming connections. Problems usually aren't in nginx, but it's worth checking if none of the previous logs reveal anything useful.
+
+```bash
+sudo journalctl -u nginx
+sudo tail -n 100 /var/log/nginx/error.log
+```
+
+## Diagnostics
+
+### Troubleshooting keyboard/mouse issues
+
+If TinyPilot fails to forward keystrokes, one way to debug is by checking if you can write to the keyboard interface from the command line:
+
+```bash
+# Should type "Hi" on the remote screen
+echo -ne "\x20\0\xb\0\0\0\0\0" > /dev/hidg0 && \
+  echo -ne "\0\0\xc\0\0\0\0\0" > /dev/hidg0 && \
+  echo -ne "\0\0\0\0\0\0\0\0" > /dev/hidg0
+```
+
+When these commands hang indefinitely, it means that your USB-C cable does not work. It might not support USB OTG or it may be damaged. Swapping with a good cable should fix the problem.

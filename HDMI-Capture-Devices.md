@@ -26,6 +26,14 @@ TinyPilot's settings are configured by default for compatibility with the MacroS
 
 **Notes**: Has a secondary Micro USB output and a physical switch to switch between the attached USB cable and Micro USB.
 
+### "Video Capture HDMI", aluminium case, cabled
+
+![image](https://user-images.githubusercontent.com/20259120/93255829-bf04ab80-f79a-11ea-9d54-4b7f56e3ba84.jpg)
+
+**Status**: Tested compatible (@rvdwegen)
+
+**Notes**: MS2109 chip has no cooling element attached. Claims to be USB 3.0 but is actually 2.0
+
 ## Toshiba TC358743 capture devices
 
 The Toshiba TC358743 is a chip that connects to the Pi's CSI bridge. It's more expensive than the MS2109, but gives the user more flexibility.

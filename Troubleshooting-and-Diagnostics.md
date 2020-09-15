@@ -21,7 +21,7 @@ sudo journalctl -u tinypilot
 TinyPilot uses [uStreamer](https://github.com/pikvm/ustreamer) for video streaming. Check logs here if you're having issues seeing the remote screen.
 
 ```bash
-sudo journalctl -u tinypilot
+sudo journalctl -u ustreamer
 ```
 
 ### nginx

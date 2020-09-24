@@ -33,6 +33,14 @@ sudo journalctl -u nginx
 sudo tail -n 100 /var/log/nginx/error.log
 ```
 
+You can safely ignore errors that look like this:
+
+```text
+2020/09/24 12:11:00 [error] 799#799: *254 connect() failed (111: Connection refused) while connecting to upstream, client: 192.168.1.106, server: tinypilot, request: "GET /socket.io/?EIO=3&transport=polling&t=NJ0uTPQ HTTP/1.1", upstream: "http://127.0.0.1:8000/socket.io/?EIO=3&transport=polling&t=NJ0uTPQ", host: "tinypilot", referrer: "http://tinypilot/"
+```
+
+Those usually just mean that TinyPilot's backend restarted while a user was connected.
+
 ## Diagnostics
 
 ### Troubleshooting keyboard/mouse issues

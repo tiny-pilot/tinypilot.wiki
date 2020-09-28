@@ -2,6 +2,14 @@
 
 You can find logs for TinyPilot through the following commands:
 
+### Log dump
+
+TinyPilot comes with a log dumper script that pulls logs from relevant services on the device and allows you to upload them to a shareable URL:
+
+```bash
+/opt/tinypilot/dev-scripts/dump-logs
+```
+
 ### Browser console logs
 
 If the TinyPilot web app is misbehaving, the first place to check is the JavaScript console. You can find this in most browsers by hitting F12 and selecting the "Console" tab.

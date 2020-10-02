@@ -58,7 +58,7 @@ We also need to generate the dhparam.pem file with the command:
 Now we need to edit tinypilot.conf again – see below  
 Here’s the entire file (update **YOUR_SERVER_NAME** as necessary. Anything I didn’t fully understand, such as proxy_pass I left alone and it seems to work) 
 
-      sever {
+      server {
           listen 443 ssl;
           listen [::]:443 ssl;
           include snippets/self-signed.conf;

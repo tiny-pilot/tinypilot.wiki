@@ -10,13 +10,11 @@ Therefore, **we recommend against powering your TinyPilot device from an externa
 
 ## Power/Data splitter
 
-TinyPilot is in the process of manufacturing a custom power protector for the Raspberry Pi. It allows the Pi to maintain a data connection with the target computer while also preventing dangerous power backflow.
+TinyPilot offers a custom power protector for the Raspberry Pi. It disconnects the USB-C power line from the USB data cable connected to the target computer. This allows the Pi to maintain a data connection with the target computer while also preventing dangerous power backflow.
 
-[![tinypilot-power-connector-600px](https://user-images.githubusercontent.com/7783288/92731250-d7ac3600-f342-11ea-8de7-b74c81a1239f.jpg)](https://tinypilotkvm.com/product/tinypilot-power-connector)
+[![TinyPilot Power Connector](https://user-images.githubusercontent.com/7783288/97229495-d8900e80-17ae-11eb-9469-f95ff9bc4650.jpg)](https://tinypilotkvm.com/product/tinypilot-power-connector)
 
-It is on track to ship by mid-to-late September 2020.
-
-* [Pre-order](https://tinypilotkvm.com/product/tinypilot-power-connector)
+* [Order](https://tinypilotkvm.com/product/tinypilot-power-connector)
 
 ## Running exclusively on USB power
 

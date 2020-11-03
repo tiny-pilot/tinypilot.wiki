@@ -9,7 +9,7 @@ curl \
   --show-error \
   https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
     bash - && \
-  reboot
+  sudo reboot
 ```
 
 To disable debug logging, run the same command with `tinypilot_enable_debug_logging=no`.

@@ -43,9 +43,9 @@ Reboot
 `sudo reboot now`
 
 Change user to tinypilot  
-`sudo su tinypilot`
-Create a TransmitRF.py file in /opt/tinypilot/app/  
-`nano /opt/tinypilot/app/TransmitRF.py`
+`sudo su tinypilot`  
+Create a TransmitRF.py file in /opt/tinypilot/app/   
+`nano /opt/tinypilot/app/TransmitRF.py`  
 Add the following code to it  
 
 	import time

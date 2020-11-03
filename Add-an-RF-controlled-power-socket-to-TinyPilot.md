@@ -336,9 +336,14 @@ Add
 
 Make sure that owner and group are tinypilot for all these files.
 
-You should now be good to go. I find that with the socket nearby I can put the cover back on my Neo case and the signal will still get through to control the socket. If this doesn't work for you add a 17cm piece of wire to the antenna point (twist in place if you don't like soldering) in the corner of the board and poke it out the headphone socket!
-
-
-
+You should now be good to go.  
 
 Access your tinypilot website ,click on the new server power icon and see if it works!
+
+I find that with the socket nearby I can put the cover back on my Neo case and the signal will still get through to control the socket.   
+If this doesn't work for you add a 17cm piece of wire to the antenna point (twist in place if you don't like soldering) in the corner of the board and poke it out the headphone socket!
+
+![Pi with antenna](https://raw.githubusercontent.com/UEA-envsoft/TinyPilot-RF-Socket-Control/main/pi%20with%20antenna.png)
+
+
+

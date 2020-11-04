@@ -40,6 +40,8 @@ curl \
   sudo reboot
 ```
 
+* Note: The TC358743 is special in that it's "sticky." It persists across installations unless you perform another install explicitly disabling it with `ustreamer_use_tc358743_device=no`.
+
 
 ### Making installation options permanent
 

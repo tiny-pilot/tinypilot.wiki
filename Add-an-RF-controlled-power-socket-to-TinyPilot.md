@@ -5,7 +5,7 @@ Please note that many of the modifications described below will be lost if use t
 
 This guide is based on version 1.1.3 of TinyPilot - my versions of new and modified files can be found here https://github.com/UEA-envsoft/TinyPilot-RF-Socket-Control
 
-There are 2 secions to this guide. Section one covers enabling control of an RF socket from a Pi, the second covers adding this to the TinyPilot browser interface.
+There are 2 sections to this guide. The first covers enabling control of an RF socket from a Pi, the second covers adding this to the TinyPilot browser interface.
 
 # Step 1 RF socket control
 This is based on the work of G Kristiansen on instructables: https://www.instructables.com/Super-Simple-Raspberry-Pi-433MHz-Home-Automation/
@@ -114,7 +114,7 @@ Sadly I failed utterly. I’m hoping that someone will update this wiki with the
 My solution was stupidly complicated and deeply inelegant, but it did work.  
 I added php to the pi. I then created two php pages which called the power on or power off python routine and then used javascript to return to the tinypilot main page!
 
-Adding php:  
+### Adding php:  
 As user pi:  
 `sudo apt-get update`  
 `sudo apt install php-fpm`   
@@ -147,10 +147,12 @@ Reboot
 
 `sudo reboot now`
 
-Now to modify the website
+### Now to modify the website
 
+**A new icon for server power control**  
 Copy rem-power-icon.png from https://github.com/UEA-envsoft/TinyPilot-RF-Socket-Control to /opt/tinypilot/app/static/img 
 
+**Two php files to call the python routines**  
 As user tinypilot create rempowoff.php and rempowon.php files in /opt/tinypilot/app/static
 
 `sudo su tinypilot`  
@@ -172,11 +174,12 @@ As user tinypilot create rempowoff.php and rempowon.php files in /opt/tinypilot/
 
 If you have used one of b to f codes you will have to edit these files accordingly.
 
+**Add the new icon to the navigation bar**  
 Modify  navbar.html in /opt/tinypilot/app/templates/components 
 
 `nano /opt/tinypilot/app/templates/components/navbar.html`
 
-below 
+Below 
 
     <li class="nav-icon source-link">
           <a href="https://github.com/mtlynch/tinypilot">
@@ -184,7 +187,7 @@ below
           </a>
     </li>  
 
-Add
+add
 
     <li class="nav-icon power">
           <a id="rem-power-btn" href="#" >
@@ -192,8 +195,7 @@ Add
           </a>
     </li>
 
-
-Create rem-power-dialog.html in /opt/tinypilot/app/templates/custom elements
+**Create rem-power-dialog**
 
 `nano /opt/tinypilot/app/templates/custom-elements/rem-power-dialog.html`
 
@@ -324,13 +326,14 @@ Create rem-power-dialog.html in /opt/tinypilot/app/templates/custom elements
 	  })();
 	</script>
 
+**Add the power dialog to the index page**  
 Edit /opt/tinypilot/app/templates/index.html 
 `nano /opt/tinypilot/app/templates/index.html`
  
-below
+Below
 
         <shutdown-dialog id="shutdown-dialog"></shutdown-dialog>
-Add
+add
 
         <rem-power-dialog id="rem-power-dialog"></rem-power-dialog> 
 

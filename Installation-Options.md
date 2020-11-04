@@ -26,14 +26,12 @@ curl \
   sudo reboot
 ```
 
-### Example: CSI to HDMI capture chip
+### Example: TC358743 HDMI to CSI capture chip
 
 If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
 
 ```bash
-# Clear any previous ustreamer builds
-sudo rm -rf /opt/ustreamer
-export TINYPILOT_INSTALL_VARS="ustreamer_encoder=omx ustreamer_format=uyvy ustreamer_workers=3 ustreamer_persistent=true ustreamer_use_dv_timings=true ustreamer_drop_same_frames=30"
+export TINYPILOT_INSTALL_VARS="ustreamer_use_tc358743_device= yes"
 curl \
   --silent \
   --show-error \

@@ -31,7 +31,7 @@ curl \
 If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
 
 ```bash
-export TINYPILOT_INSTALL_VARS="ustreamer_use_tc358743_device=yes"
+export TINYPILOT_INSTALL_VARS="ustreamer_capture_device=tc358743"
 curl \
   --silent \
   --show-error \

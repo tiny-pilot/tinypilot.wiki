@@ -119,7 +119,7 @@ As user pi:
 `sudo apt-get update`  
 `sudo apt install php-fpm`   
 
-Change user and group to from www-data to tinypilot for php  
+Change user and group from _www-data_ to _tinypilot_ in the php www.conf file    
 `sudo nano /etc/php/7.3/fpm/pool.d/www.conf`  
 Change the user and group references:  
 

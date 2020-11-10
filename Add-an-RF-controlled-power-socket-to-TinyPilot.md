@@ -265,7 +265,7 @@ add
 		<div>
 		  <h3>Control Power on Remote Device?</h3>
 		  <p>
-			Note that this will power up or  down <strong>The Remote Device</strong$
+			Note that this will power up or  down <strong>The Remote Device</strong>, not the Tiny Pilot Pi to which it is attached.
 		  </p>
 	          <a href = "rempowon.php">
 		  <button id="rem-power-on" class="btn-danger" type="button"> 

@@ -124,7 +124,7 @@ Change user and group from _www-data_ to _tinypilot_ in the php www.conf file
 Change the user and group references:  
 
     user = tinypilot  
-    group = tinlypilot  
+    group = tinypilot  
 
 Now we need to make some changes to the nginx site configuration  
 `sudo nano /etc/nginx/sites-enabled/tinypilot.conf`

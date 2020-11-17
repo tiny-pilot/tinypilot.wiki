@@ -38,7 +38,7 @@ TinyPilot's settings are configured by default for compatibility with the MacroS
 
 The Toshiba TC358743 is a chip that connects to the Pi's CSI bridge. It's more expensive than the MS2109, but gives the user more flexibility.
 
-TinyPilot has been tested to work with TC358743-based chips, but it requires [manual tweaks to the installation options](https://github.com/mtlynch/tinypilot/wiki/Installation-Options#advanced-installation).
+TinyPilot has been tested to work with TC358743-based chips, but it requires [manual tweaks to the installation options](https://github.com/mtlynch/tinypilot/wiki/Installation-Options#example-tc358743-hdmi-to-csi-capture-chip).
 
 ### C779
 

@@ -21,3 +21,7 @@ TinyPilot, by default, assumes the target system expects a QWERTY keyboard layou
 Each layout file defines named constants for each possible key. If you find a key with no existing named constant, define a new one and add it to your layout file with the value from evtest. In every other layout file in `keycodes/`, add the new constant to the bottom with an assignment of `0x0`.
 
 Then, open up [keycodes.info](https://keycode.info/) in a web browser. Press the unrepresented key with the browser window focused. Note the code that appears when you push that button, which is the key's JavaScript keycode. Add the JavaScript keycode as the key in the giant dict in [`app/js_to_hid.py`](https://github.com/mtlynch/tinypilot/blob/9503ea56074f05412499e10d6eb9f68a715644f3/app/js_to_hid.py), mapping it to the new named constant you defined in your layout file.
+
+## Other resources
+
+* [Keyboard layouts](http://kbdlayout.info/)

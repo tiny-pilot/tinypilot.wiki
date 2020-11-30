@@ -51,44 +51,6 @@ echo 'export TINYPILOT_INSTALL_VARS="ustreamer_resolution=1280x720 tinypilot_rep
 . ~/.bashrc
 ```
 
-## Remote installation
-
-If you have Ansible installed on your local machine, you can configure TinyPilot on a Raspberry Pi device using the [TinyPilot Ansible role](https://github.com/mtlynch/ansible-role-tinypilot). To configure TinyPilot remotely, run the following commands from your Ansible control node:
-
-```bash
-PI_HOSTNAME="raspberrypi" # Change to your pi's hostname
-PI_SSH_USERNAME="pi"      # Change to your Pi username
-
-# Install the TinyPilot Ansible role
-ansible-galaxy install mtlynch.tinypilot
-
-# Create a minimal Ansible playbook to configure your Pi
-echo "- hosts: $PI_HOSTNAME
-  roles:
-    - role: mtlynch.tinypilot" > install.yml
-
-ansible-playbook \
-  --inventory "$PI_HOSTNAME", \
-  --user "$PI_SSH_USERNAME" \
-  --ask-pass \
-  --become \
-  --become-method sudo \
-  install.yml
-
-ansible \
-  "$PI_HOSTNAME" \
-  -m reboot \
-  --inventory "$PI_HOSTNAME", \
-  --user "$PI_SSH_USERNAME" \
-  --ask-pass \
-  --become \
-  --become-method sudo
-```
-
-After running these commands, you should be able to access TinyPilot through a web browser at:
-
-* [http://raspberrypi/](http://raspberrypi/)
-
 ## Developer installation
 
 If you're interested in contributing to TinyPilot, follow these instructions to install the required developer packages in your development environment:

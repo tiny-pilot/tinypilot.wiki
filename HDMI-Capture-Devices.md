@@ -50,7 +50,7 @@ TinyPilot has been tested to work with TC358743-based chips, but it requires [ma
 
 ![image](https://user-images.githubusercontent.com/7783288/91890390-63e09e00-ec5d-11ea-9880-55852d5b3e54.png)
 
-**Status**: Untested
+**Status**: Tested compatible (@mtlynch)
 
 ### Auvidea B101 HDMI to CSI-2 Bridge
 

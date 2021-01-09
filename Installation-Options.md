@@ -80,3 +80,33 @@ To run TinyPilot on a non-Pi machine, run:
 ```bash
 ./dev-scripts/serve-dev
 ```
+
+## Use Proxy
+
+If you have to install TinyPilot under proxy, run 2 commands before installation commands:
+
+```
+export http_proxy=http://<proxy server address>:<proxy port>/
+export https_proxy=${http_proxy}
+```
+
+If you use authenticated proxy:
+
+```
+export http_proxy=http://<proxy username>:<proxy password>@<proxy server address>:<proxy port>/
+export https_proxy=${http_proxy}
+```
+
+Here's an example that installs TinyPilot under proxy.
+
+```
+export http_proxy=http://user:password@myproxy:8080/
+export https_proxy=${http_proxy}
+
+curl \
+  --silent \
+  --show-error \
+  https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
+    bash - && \
+  sudo reboot
+```

@@ -90,7 +90,7 @@ export http_proxy=http://<proxy server address>:<proxy port>/
 export https_proxy=${http_proxy}
 ```
 
-If you use authenticated proxy:
+If the proxy requires a username and password:
 
 ```
 export http_proxy=http://<proxy username>:<proxy password>@<proxy server address>:<proxy port>/

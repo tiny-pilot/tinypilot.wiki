@@ -88,6 +88,7 @@ This procedures shows how to install TinyPilot using proxy.
 1. get `quick-install` script.
 
 ```bash
+sudo su
 export http_proxy=http://<proxy server address>:<proxy port>/
 # if you use proxy which requires login:
 # export http_proxy=http://<user id>:<password>@<proxy server address>:<proxy port>/
@@ -107,6 +108,6 @@ sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/'
 
 ```bash
 export TINYPILOT_INSTALL_VARS="tinypilot_pip_args='--trusted-host pypi.org --trusted-host files.pythonhosted.org'"
-export GIT_SSL_NO_VERIFY=1 
-bash quick-install-proxy && sudo reboot
+git config --global ssl.Verify false
+bash quick-install-proxy && git config --global ssl.Verify true && reboot
 ```

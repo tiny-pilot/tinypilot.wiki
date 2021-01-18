@@ -107,5 +107,6 @@ sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/'
 
 ```bash
 export TINYPILOT_INSTALL_VARS="tinypilot_pip_args='--trusted-host pypi.org --trusted-host files.pythonhosted.org'"
+export GIT_SSL_NO_VERIFY=1 
 bash quick-install-proxy && sudo reboot
 ```

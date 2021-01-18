@@ -80,3 +80,32 @@ To run TinyPilot on a non-Pi machine, run:
 ```bash
 ./dev-scripts/serve-dev
 ```
+
+## Use proxy
+
+This procedures shows how to install TinyPilot using proxy.
+
+1. get `quick-install` script.
+
+```bash
+export http_proxy=http://<proxy server address>:<proxy port>/
+# if you use authenticated proxy:
+# export http_proxy=http://<user id>:<password>@<proxy server address>:<proxy port>/
+export https_proxy=${http_proxy}
+wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install
+```
+
+2. Edit `quick-install` and save as `quick-install-proxy`
+
+```bash
+sed -e 's/sudo apt-get/sudo -E apt/' quick-install > quick-install-proxy
+sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.pythonhosted.org install/' quick-install-proxy
+sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/' quick-install-proxy
+```
+
+3. run `quick-install-proxy`
+
+```bash
+export TINYPILOT_INSTALL_VARS="tinypilot_pip_args='--trusted-host pypi.org --trusted-host files.pythonhosted.org'"
+bash quick-install-proxy && sudo reboot
+```

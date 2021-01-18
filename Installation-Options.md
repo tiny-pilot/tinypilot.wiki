@@ -89,7 +89,7 @@ This procedures shows how to install TinyPilot using proxy.
 
 ```bash
 export http_proxy=http://<proxy server address>:<proxy port>/
-# if you use authenticated proxy:
+# if you use proxy which requires login:
 # export http_proxy=http://<user id>:<password>@<proxy server address>:<proxy port>/
 export https_proxy=${http_proxy}
 wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install

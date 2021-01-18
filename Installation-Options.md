@@ -98,7 +98,7 @@ wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/
 2. Edit `quick-install` and save as `quick-install-proxy`
 
 ```bash
-sed -e 's/sudo apt-get/sudo -E apt/' quick-install > quick-install-proxy
+sed -e 's/sudo apt-get/sudo -E apt-get/' quick-install > quick-install-proxy
 sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.pythonhosted.org install/' quick-install-proxy
 sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/' quick-install-proxy
 ```

@@ -53,33 +53,7 @@ echo 'export TINYPILOT_INSTALL_VARS="ustreamer_resolution=1280x720 tinypilot_rep
 
 ## Developer installation
 
-If you're interested in contributing to TinyPilot, follow these instructions to install the required developer packages in your development environment:
-
-```bash
-python3.7 -m venv venv && \
-  . venv/bin/activate && \
-  pip install --requirement requirements.txt && \
-  pip install --requirement dev_requirements.txt && \
-  npm install prettier@2.0.5
-```
-
-To run TinyPilot's build scripts, run:
-
-```bash
-./dev-scripts/build
-```
-
-To enable TinyPilot's Git hooks, run:
-
-```bash
-./hooks/enable_hooks
-```
-
-To run TinyPilot on a non-Pi machine, run:
-
-```bash
-./dev-scripts/serve-dev
-```
+If you're interested in contributing to TinyPilot, see the [CONTRIBUTING](https://github.com/mtlynch/tinypilot/blob/master/CONTRIBUTING.md) file for instructions on setting up your development environment.
 
 ## Use proxy
 

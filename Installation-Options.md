@@ -44,11 +44,13 @@ curl \
 
 ### Making installation options permanent
 
-These settings apply to only the current shell session. If you'd like to apply these installation options on every update, add them to your `.bashrc` file:
+These settings apply to only the current shell session. If you'd like to apply these installation options on every update, add them to your TinyPilot `settings.yml` file:
 
 ```bash
-echo 'export TINYPILOT_INSTALL_VARS="ustreamer_resolution=1280x720 tinypilot_repo_branch=1.0.2"' >> ~/.bashrc
-. ~/.bashrc
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
+echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
 ## Developer installation

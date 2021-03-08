@@ -18,7 +18,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | Vertiv       | MPU2016 | Yes | No | N/A |  | No |
 | Vertiv       | MPU8032 | Yes | No | N/A |  | No |
 | Vertiv       | AutoView 2020 | Yes | No | N/A |  | No |
-|SANWA |[SW-KVM4LUN](https://www.sanwa.co.jp/product/syohin.asp?code=SW-KVM4LUN)| Yes | Yes | Yes | (KB works when Pi4 connects to USB port of KB, Mouse works when Pi4 connects to USB port of Mouse.) | No |
+|SANWA |[SW-KVM4LUN](https://www.sanwa.co.jp/product/syohin.asp?code=SW-KVM4LUN)| Yes | Yes | Yes | KB works when Pi4 connects to USB port of KB, Mouse works when Pi4 connects to USB port of Mouse. | No |
 
 ## Incompatible
 

@@ -4,7 +4,9 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 
 | Manufacturer | Model | Keyboard Works | Mouse Works | Hotkey Switching Works | Notes | Verified by TinyPilot |
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
+| AIMOS | [4-Port HDMI KVM](https://www.amazon.com/dp/B0817YFJKW/) | Yes | Yes | Yes | TinyPilot can't boot while connected to the KVM because the KVM handles power strangely, but it works if you connect TinyPilot after it's already booted. | Yes |
 | E-SDS        | [8-Port HDMI KVM Switch 4K](https://www.amazon.com/gp/product/B01CJJXPII/) | Yes | Yes | Yes |  | No |
+| AIMOS | [2-Port HDMI KVM](https://www.amazon.com/gp/product/B07SX1BZGT/) | Yes | Yes | Yes | TinyPilot can't boot while connected to the KVM because the KVM handles power strangely, but it works if you connect TinyPilot after it's already booted. | No |
 
 ## Limited compatibility
 
@@ -17,8 +19,6 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | Vertiv       | MPU8032 | Yes | No | N/A |  | No |
 | Vertiv       | AutoView 2020 | Yes | No | N/A |  | No |
 |SANWA |[SW-KVM4LUN](https://www.sanwa.co.jp/product/syohin.asp?code=SW-KVM4LUN)| Yes | Yes | Yes | KB works when Pi4 connects to USB port of KB, Mouse works when Pi4 connects to USB port of Mouse. | No |
-| AIMOS | [4-Port HDMI KVM](https://www.amazon.com/dp/B0817YFJKW/) | Yes | Yes | Yes | Video works for some users, not for others | Yes, but haven't found a hardware configuration that works with video, will re-test after 2021-03-11 |
-| AIMOS | [2-Port HDMI KVM](https://www.amazon.com/gp/product/B07SX1BZGT/) | Yes | Yes | Yes | Video works for some users, not for others | Tested the 4-port version, see above |
 
 ## Incompatible
 

@@ -28,7 +28,7 @@ TinyPilot comes with a log dumper script that pulls logs from relevant services 
 
 ### Browser console logs
 
-If the TinyPilot web app is misbehaving, the first place to check is the JavaScript console. You can find this in most browsers by hitting F12 and selecting the "Console" tab.
+If the TinyPilot web app is misbehaving, the first place to check is the JavaScript console. You can find this in most browsers by right clicking the screen, clicking the "Inspect" item, and then selecting the "Console" tab:
 
 ![image](https://user-images.githubusercontent.com/7783288/92540311-21e1ca00-f212-11ea-8fb6-b974195de0d4.png)
 

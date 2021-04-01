@@ -4,7 +4,8 @@ For a simple installation/upgrade of TinyPilot, see the [instructions in the mai
 
 ## Advanced installation
 
-To choose configuration options for the install, specify them in the `TINYPILOT_INSTALL_VARS` environment variable.
+To choose configuration options for the install, specify them in the `/home/tinypilot/settings.yml` file.
+These settings would persist on every update too.
 
 Possible variables are available in:
 
@@ -16,8 +17,18 @@ Possible variables are available in:
 
 Here's an example that installs TinyPilot with a desired capture resolution of 1280x720 and chooses the 1.0.2 version of TinyPilot.
 
+1. Add the installation options to your TinyPilot `settings.yml` file:
+
 ```bash
-export TINYPILOT_INSTALL_VARS="ustreamer_resolution=1280x720 tinypilot_repo_branch=1.0.2"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
+echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+```
+
+2. run the `quick-install` script:
+
+```bash
 curl \
   --silent \
   --show-error \
@@ -30,27 +41,23 @@ curl \
 
 If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
 
+1. Add the installation options to your TinyPilot `settings.yml` file:
+
 ```bash
-export TINYPILOT_INSTALL_VARS="ustreamer_capture_device=tc358743"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
+echo 'ustreamer_capture_device: "tc358743"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+```
+
+2. run the `quick-install` script:
+
+```bash
 curl \
   --silent \
   --show-error \
   https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
     bash - && \
   sudo reboot
-```
-
-* Note: The ustreamer_capture_device variable is special in that it's "sticky." It persists across installations unless you perform another install explicitly changing it.
-
-### Making installation options permanent
-
-These settings apply to only the current shell session. If you'd like to apply these installation options on every update, add them to your TinyPilot `settings.yml` file:
-
-```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
 ## Developer installation
@@ -80,10 +87,17 @@ sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.python
 sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/' quick-install-proxy
 ```
 
-3. run `quick-install-proxy`
+3. Add the installation options to your TinyPilot `settings.yml` file:
 
 ```bash
-export TINYPILOT_INSTALL_VARS="tinypilot_pip_args='--trusted-host pypi.org --trusted-host files.pythonhosted.org'"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
+echo 'tinypilot_pip_args: "--trusted-host pypi.org --trusted-host files.pythonhosted.org"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+```
+
+4. run `quick-install-proxy`
+
+```bash
 git config --global ssl.Verify false
 bash quick-install-proxy && git config --global ssl.Verify true && reboot
 ```

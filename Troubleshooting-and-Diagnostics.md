@@ -6,6 +6,8 @@ You can find logs for TinyPilot through the following commands:
 
 If you can access the TinyPilot web UI, you can find your logs under System > Logs.
 
+![image](https://user-images.githubusercontent.com/7783288/115303805-13597a80-a132-11eb-802b-33c24ecfcae6.png)
+
 If you're not able to access the TinyPilot web UI, you can run this command instead from your TinyPilot device.
 
 ```bash

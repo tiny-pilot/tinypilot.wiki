@@ -1,26 +1,12 @@
-## Enable debug logging
-
-To increase TinyPilot debug logging, run the following command to perform an upgrade that enables debug logging:
-
-```bash
-export TINYPILOT_INSTALL_VARS="tinypilot_enable_debug_logging=yes"
-curl \
-  --silent \
-  --show-error \
-  https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
-    bash - && \
-  sudo reboot
-```
-
-To disable debug logging, run the same command with `tinypilot_enable_debug_logging=no`.
-
 ## Logs
 
 You can find logs for TinyPilot through the following commands:
 
-### Log dump
+### Browser log export
 
-TinyPilot comes with a log dumper script that pulls logs from relevant services on the device and allows you to upload them to a shareable URL:
+If you can access the TinyPilot web UI, you can find your logs under System > Logs.
+
+If you're not able to access the TinyPilot web UI, you can run this command instead from your TinyPilot device.
 
 ```bash
 /opt/tinypilot/dev-scripts/dump-logs

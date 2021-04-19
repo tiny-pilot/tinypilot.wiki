@@ -2,7 +2,7 @@
 
 You can find logs for TinyPilot through the following commands:
 
-### Browser log export
+### Application log export
 
 If you can access the TinyPilot web UI, you can find your logs under System > Logs.
 

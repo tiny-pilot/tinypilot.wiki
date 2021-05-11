@@ -84,20 +84,12 @@ wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/
 ```bash
 sed -e 's/sudo apt-get/sudo -E apt-get/' quick-install > quick-install-proxy
 sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.pythonhosted.org install/' quick-install-proxy
-sed -i -e 's/ansible-galaxy install --/ansible-galaxy install --ignore-cert --/' quick-install-proxy
+sed -i -e "s/ansible-galaxy install/ansible-galaxy install --ignore-cert/" quick-install-proxy
 ```
 
-3. Add the installation options to your TinyPilot `settings.yml` file:
+3. run `quick-install-proxy`
 
 ```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'tinypilot_pip_args: "--trusted-host pypi.org --trusted-host files.pythonhosted.org"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
-```
-
-4. run `quick-install-proxy`
-
-```bash
-git config --global ssl.Verify false
-bash quick-install-proxy && git config --global ssl.Verify true && reboot
+export GIT_SSL_NO_VERIFY=1 
+bash quick-install-proxy && reboot
 ```

@@ -90,6 +90,5 @@ sed -i -e "s/ansible-galaxy install/ansible-galaxy install --ignore-cert/" quick
 3. run `quick-install-proxy`
 
 ```bash
-export GIT_SSL_NO_VERIFY=1 
 bash quick-install-proxy && reboot
 ```

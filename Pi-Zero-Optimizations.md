@@ -18,3 +18,12 @@ ustreamer_drop_same_frames: 15
 ```
 
 Re-run the [installation command](https://github.com/mtlynch/tinypilot#simple-installation) after adding these lines.
+
+## Disable WiFi Power Management
+
+When wireless power management is enabled on the Pi Zero W it can sometimes cause sluggish performance. It's suggested that you disable power management on the `wlan0` interface to improve responsiveness. The simplest way to accomplish this goal is to insert the following lines into `/etc/rc.local` before the `exit 0` line.
+
+```
+# Disable WiFi Power Management
+iwconfig wlan0 power off
+```

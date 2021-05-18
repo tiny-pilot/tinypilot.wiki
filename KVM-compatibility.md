@@ -12,6 +12,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 
 | Manufacturer | Model | Keyboard Works | Mouse Works | Hotkey Switching Works | Notes | Verified by TinyPilot |
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
+| Avocent | DSR 4020 16-port | Yes | No | ??? | | No |
 | CKLau        | [4-Port HDMI KVM](https://www.amazon.com/dp/B08K4BNH24/) | Yes | Yes | No | Doesn't show boot screens | [Yes](https://github.com/mtlynch/tinypilot/issues/78#issuecomment-783755302) |
 | TESmart      | [8-Port HDMI KVM](https://www.amazon.com/gp/product/B06XKXTV5T/) | Yes | Yes | No | Video lag, doesn’t recognize keyboard/mouse input, keyboard/mouse works when plugged into usb hub, but lose hotkey switching | No |
 | FJGear       | [4-port USB 2.0 HDMI](https://www.amazon.com/dp/B075KBCPKZ) | Yes | ??? | For some users |  | No |

@@ -6,7 +6,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
 | AIMOS | [4-Port HDMI KVM](https://www.amazon.com/dp/B0817YFJKW/) | Yes | Yes | Yes | TinyPilot can't boot while connected to the KVM because the KVM handles power strangely, but it works if you connect TinyPilot after it's already booted. If you put a [powered HDMI splitter](https://smile.amazon.com/gp/product/B005HXFARS/) between the TinyPilot and the KVM, everything works. | Yes |
 | AIMOS | [2-Port HDMI KVM](https://www.amazon.com/gp/product/B07SX1BZGT/) | Yes | Yes | Yes | TinyPilot can't boot while connected to the KVM because the KVM handles power strangely, but it works if you connect TinyPilot after it's already booted. If you put a [powered HDMI splitter](https://smile.amazon.com/gp/product/B005HXFARS/) between the TinyPilot and the KVM, everything works. | No |
-| E-SDS        | [8-Port HDMI KVM Switch 4K](https://www.amazon.com/gp/product/B01CJJXPII/) | Yes | Yes | Yes |  | No |
+| E-SDS        | [8-Port HDMI KVM Switch 4K](https://www.amazon.com/gp/product/B01CJJXPII/) | Yes | Yes | Yes | TinyPilot's USB output must plug into the KVM's keyboard/mouse input. Connecting to other USB ports on the KVM won't work. | No |
 
 ## Limited compatibility
 

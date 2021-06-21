@@ -18,7 +18,10 @@ If you're not able to access the TinyPilot web UI, you can run this command inst
 
 If the TinyPilot web app is misbehaving, the first place to check is the JavaScript console. You can find this in most browsers by right clicking the screen, clicking the "Inspect" item, and then selecting the "Console" tab:
 
-![image](https://user-images.githubusercontent.com/7783288/92540311-21e1ca00-f212-11ea-8fb6-b974195de0d4.png)
+![image](https://user-images.githubusercontent.com/7783288/122814840-ba79a000-d2a2-11eb-9c88-6814886f2781.png)
+
+![image](https://user-images.githubusercontent.com/7783288/122814885-c82f2580-d2a2-11eb-8025-149f2fbae943.png)
+
 
 ### TinyPilot server
 

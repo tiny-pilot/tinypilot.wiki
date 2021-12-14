@@ -4,7 +4,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 
 | Manufacturer | Model | Keyboard Works | Mouse Works | Hotkey Switching Works | Notes | Verified by TinyPilot |
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
-| E-SDS        | [8-Port HDMI KVM Switch 4K](https://www.amazon.com/gp/product/B01CJJXPII/) | Yes | Yes | Yes | TinyPilot's USB output must plug into the KVM's keyboard/mouse input. Connecting to other USB ports on the KVM won't work. | No |
+| E-SDS        | [8-Port HDMI KVM Switch 4K MT0801HK](https://www.newegg.com/p/1DJ-00NX-00002) | Yes | Yes | Yes | TinyPilot's USB output must plug into the KVM's keyboard/mouse input. Connecting to other USB ports on the KVM won't work. | No |
 
 ## Limited compatibility
 

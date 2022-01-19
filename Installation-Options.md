@@ -20,13 +20,14 @@ Here's an example that installs TinyPilot with a desired capture resolution of 1
 1. Add the installation options to your TinyPilot `settings.yml` file:
 
 ```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
+  sudo useradd --create-home --system --user-group tinypilot && \
+  echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
+  echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
+  sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-2. run the `quick-install` script:
+2. Run the `quick-install` script:
 
 ```bash
 curl \
@@ -44,12 +45,13 @@ If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/
 1. Add the installation options to your TinyPilot `settings.yml` file:
 
 ```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}"
-sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
+  sudo useradd --create-home --system --user-group tinypilot && \
+  echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
+  sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-2. run the `quick-install` script:
+2. Run the `quick-install` script:
 
 ```bash
 curl \
@@ -89,13 +91,14 @@ sed -i -e "s/ansible-galaxy install/ansible-galaxy install --ignore-cert/" quick
 3. Add the installation options to your TinyPilot `settings.yml` file:
 
 ```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'tinypilot_pip_args: "--trusted-host pypi.org --trusted-host files.pythonhosted.org"' | sudo tee -a "${TINYPILOT_SETTINGS}"
-sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
+  sudo useradd --create-home --system --user-group tinypilot && \
+  echo 'tinypilot_pip_args: "--trusted-host pypi.org --trusted-host files.pythonhosted.org"' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
+  sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-4. run `quick-install-proxy`
+4. Run `quick-install-proxy`
 
 ```bash
-bash quick-install-proxy && reboot
+quick-install-proxy && reboot
 ```

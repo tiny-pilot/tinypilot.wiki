@@ -45,7 +45,7 @@ If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/
 
 ```bash
 TINYPILOT_SETTINGS="/home/tinypilot/settings.yml"
-echo 'ustreamer_capture_device: "tc358743"' | sudo tee -a "${TINYPILOT_SETTINGS}"
+echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}"
 sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 

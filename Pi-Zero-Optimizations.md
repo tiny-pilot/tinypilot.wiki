@@ -4,6 +4,14 @@ The Pi Zero (W) is not officially supported by TinyPilot, but it offers a low-pe
 
 * Do not enable the read-only filesystem since the overlay filesystem consumes too much memory leading to overall slower performance.
 
+## Specify the capture device
+
+If you're using a [TC358743-based HDMI to CSI capture chip](https://github.com/tiny-pilot/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), edit the file `/home/tinypilot/settings.yml`, and add the following line:
+
+```yaml
+ustreamer_capture_device: tc358743
+```
+
 ## Lower the default framerate
 
 Lowering the framerate from 30 FPS (the default) to 15 FPS drastically reduces CPU usage. This not only helps to reduce the power consumption and heat dissipation, but it also improves the responsiveness of the web interface.
@@ -15,7 +23,6 @@ To change the settings, edit the file `/home/tinypilot/settings.yml`, and add th
 ```yaml
 ustreamer_desired_fps: 15
 ustreamer_drop_same_frames: 15
-ustreamer_capture_device: tc358743
 ```
 
 Re-run the [installation command](https://github.com/mtlynch/tinypilot#simple-installation) after adding these lines.

@@ -15,6 +15,7 @@ To change the settings, edit the file `/home/tinypilot/settings.yml`, and add th
 ```yaml
 ustreamer_desired_fps: 15
 ustreamer_drop_same_frames: 15
+ustreamer_capture_device: tc358743
 ```
 
 Re-run the [installation command](https://github.com/mtlynch/tinypilot#simple-installation) after adding these lines.

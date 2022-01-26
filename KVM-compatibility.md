@@ -28,4 +28,3 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | Manufacturer | Model | Keyboard Works | Mouse Works | Hotkey Switching Works | Notes | Verified by TinyPilot |
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
 | TRENDnet | TK-803R - 8-port USB/PS2 Rack Mount | No | No | No | | No |
-| Aten     | KH1532A - 32-port KVM | Yes | No| No | Video does not work | No |

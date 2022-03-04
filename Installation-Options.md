@@ -78,6 +78,9 @@ export http_proxy=http://<proxy server address>:<proxy port>/
 # if you use proxy which requires login:
 # export http_proxy=http://<user id>:<password>@<proxy server address>:<proxy port>/
 export https_proxy=${http_proxy}
+git config --global http.proxy ${http_proxy}
+git config --global https.proxy ${https_proxy}
+git config --global http.sslVerify false
 wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install
 ```
 

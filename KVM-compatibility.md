@@ -6,7 +6,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 |--------------|-------|----------------|-------------|------------------------|-------|-----------------------|
 | E-SDS        | [8-Port HDMI KVM Switch 4K MT0801HK](https://www.newegg.com/p/1DJ-00NX-00002) | Yes | Yes | Yes | TinyPilot's USB output must plug into the KVM's keyboard/mouse input. Connecting to other USB ports on the KVM won't work. | No |
 | Greathtek    | [4-Port HDMI KVM - GHT-S7412H-U2](https://smile.amazon.com/gp/product/B08J3W2JYZ/) | Yes | Yes | Not offered in KVM | [Discussion](https://forum.tinypilotkvm.com/-216/list-of-items-that-work-with-tinypilot#post-1) | No |
-| MT-VIKI      | [4-Port HDMI KVM - MT-VIKI HK401 | Yes | Yes | Yes | [Discussion](https://forum.tinypilotkvm.com/-221/tinypilot-voyager-1-2-working-kvm) | No |
+| MT-VIKI      | 4-Port HDMI KVM - MT-VIKI HK401 | Yes | Yes | Yes | [Discussion](https://forum.tinypilotkvm.com/-221/tinypilot-voyager-1-2-working-kvm) | No |
 
 ## Limited compatibility
 

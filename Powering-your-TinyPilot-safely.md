@@ -30,4 +30,6 @@ Users often ask if they can mitigate the risk of reverse current by adding a PoE
 
 While earlier iterations of the Pi included ZVDs to prevent reverse current, the Raspberry Pi 4B [does not](https://github.com/raspberrypi/hats/blob/master/designguide.md#back-powering-the-pi-via-the-gpio-header). It is the responsibility of the HAT to provide this protection if the Pi connects to another power source (like a computer, through USB-C), but I have not found any commercially available PoE HAT that  includes this protection.
 
-You can use a PoE HAT with TinyPilot, but to mitigate the risk of reverse current, you still need to disconnect the power line from the USB cable connecting the Pi to the target computer. You can do this by putting a TinyPilot Power Connector between the Pi and the computer. If you're using PoE, you can skip connecting the Power Connector's Power port.
+TinyPilot designed and manufactured its own custom PoE HAT that protects against reverse current. PoE is available on the [TinyPilot Voyager 2](https://tinypilotkvm.com/product/tinypilot-voyager2).
+
+If you use an off-the-shelf non-TinyPilot PoE HAT, you should disconnect the power line from the USB cable connecting the Pi to the target computer. You can do this by putting a TinyPilot Power Connector between the Pi and the computer. If you're using PoE, you can skip connecting the Power Connector's Power port.

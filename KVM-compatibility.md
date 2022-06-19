@@ -7,7 +7,6 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | E-SDS        | [8-Port HDMI KVM Switch 4K MT0801HK](https://www.newegg.com/p/1DJ-00NX-00002) | Yes | Yes | Yes | TinyPilot's USB output must plug into the KVM's keyboard/mouse input. Connecting to other USB ports on the KVM won't work. | No |
 | Greathtek    | [4-Port HDMI KVM - GHT-S7412H-U2](https://smile.amazon.com/gp/product/B08J3W2JYZ/) | Yes | Yes | Not offered in KVM | [Discussion](https://forum.tinypilotkvm.com/-216/list-of-items-that-work-with-tinypilot#post-1) | No |
 | MT-VIKI      | 4-Port HDMI KVM - MT-VIKI HK401 | Yes | Yes | Yes | [Discussion](https://forum.tinypilotkvm.com/-221/tinypilot-voyager-1-2-working-kvm) | No |
-| PWAY        | [4-Port HDMI KVM Switch - PW-SH0401B](https://www.amazon.com/dp/B07VK3STG5?psc=1&ref=ppx_yo2ov_dt_b_product_details) | Yes | Yes | Yes | TinyPilot's data-port must plug into the KVM's keyboard/mouse input. NOTE: looking alike Greathtek's product. | No |
 
 ## Limited compatibility
 
@@ -23,6 +22,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | Vertiv       | MPU8032 | Yes | No | N/A |  | No |
 | Vertiv       | AutoView 2020 | Yes | No | N/A |  | No |
 |SANWA |[SW-KVM4LUN](https://www.sanwa.co.jp/product/syohin.asp?code=SW-KVM4LUN)| Yes | Yes | Yes | KB works when Pi4 connects to USB port of KB, Mouse works when Pi4 connects to USB port of Mouse. | No |
+| PWAY        | [4-Port HDMI KVM Switch - PW-SH0401B](https://www.amazon.com/dp/B07VK3STG5?psc=1&ref=ppx_yo2ov_dt_b_product_details) | Yes | Yes | Yes | The TinyPilot is not booting up when plugging to KVM-switch.  Boot the TinyPilot first and plug the KVM-switch. Further testing will be carried. NOTE: looking alike Greathtek's product. | No |
 
 ## Incompatible
 

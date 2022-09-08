@@ -1,6 +1,6 @@
 ## Simple installation
 
-For a simple installation/upgrade of TinyPilot, see the [instructions in the main README](https://github.com/mtlynch/tinypilot/blob/master/README.md#simple-installation).
+For a simple installation/upgrade of TinyPilot, see the [instructions in the main README](https://github.com/tiny-pilot/tinypilot/blob/master/README.md#simple-installation).
 
 ## Advanced installation
 
@@ -9,8 +9,8 @@ These settings would persist on every update too.
 
 Possible variables are available in:
 
-* [TinyPilot settings](https://github.com/mtlynch/ansible-role-tinypilot/blob/master/defaults/main.yml)
-* [uStreamer settings](https://github.com/mtlynch/ansible-role-ustreamer/blob/master/defaults/main.yml)
+* [TinyPilot settings](https://github.com/tiny-pilot/ansible-role-tinypilot/blob/master/defaults/main.yml)
+* [uStreamer settings](https://github.com/tiny-pilot/ansible-role-ustreamer/blob/master/defaults/main.yml)
 * [nginx settings](https://github.com/geerlingguy/ansible-role-nginx/blob/master/defaults/main.yml)
 
 ### Example: custom resolution and release version
@@ -33,14 +33,14 @@ TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
 curl \
   --silent \
   --show-error \
-  https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
+  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install | \
     bash - && \
   sudo reboot
 ```
 
 ### Example: TC358743 HDMI to CSI capture chip
 
-If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/mtlynch/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
+If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/tiny-pilot/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
 
 1. Add the installation options to your TinyPilot `settings.yml` file:
 
@@ -57,14 +57,14 @@ TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
 curl \
   --silent \
   --show-error \
-  https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install | \
+  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install | \
     bash - && \
   sudo reboot
 ```
 
 ## Developer installation
 
-If you're interested in contributing to TinyPilot, see the [CONTRIBUTING](https://github.com/mtlynch/tinypilot/blob/master/CONTRIBUTING.md) file for instructions on setting up your development environment.
+If you're interested in contributing to TinyPilot, see the [CONTRIBUTING](https://github.com/tiny-pilot/tinypilot/blob/master/CONTRIBUTING.md) file for instructions on setting up your development environment.
 
 ## Use proxy
 
@@ -81,7 +81,7 @@ export https_proxy=${http_proxy}
 git config --global http.proxy ${http_proxy}
 git config --global https.proxy ${https_proxy}
 git config --global http.sslVerify false
-wget --no-check-certificate https://raw.githubusercontent.com/mtlynch/tinypilot/master/quick-install
+wget --no-check-certificate https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install
 ```
 
 2. Edit `quick-install` and save as `quick-install-proxy`

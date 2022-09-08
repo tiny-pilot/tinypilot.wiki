@@ -27,13 +27,13 @@ TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
   sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-2. Run the `quick-install` script:
+2. Run the `get-tinypilot.sh` script:
 
 ```bash
 curl \
   --silent \
   --show-error \
-  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install | \
+  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \
     bash - && \
   sudo reboot
 ```
@@ -51,13 +51,13 @@ TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
   sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-2. Run the `quick-install` script:
+2. Run the `get-tinypilot.sh` script:
 
 ```bash
 curl \
   --silent \
   --show-error \
-  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install | \
+  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \
     bash - && \
   sudo reboot
 ```
@@ -70,7 +70,7 @@ If you're interested in contributing to TinyPilot, see the [CONTRIBUTING](https:
 
 This procedures shows how to install TinyPilot using proxy.
 
-1. get `quick-install` script.
+1. get `get-tinypilot.sh` script.
 
 ```bash
 sudo su
@@ -81,15 +81,15 @@ export https_proxy=${http_proxy}
 git config --global http.proxy ${http_proxy}
 git config --global https.proxy ${https_proxy}
 git config --global http.sslVerify false
-wget --no-check-certificate https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/quick-install
+wget --no-check-certificate https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh
 ```
 
-2. Edit `quick-install` and save as `quick-install-proxy`
+2. Edit `get-tinypilot.sh` and save as `get-tinypilot-proxied.sh`
 
 ```bash
-sed -e 's/sudo apt-get/sudo -E apt-get/' quick-install > quick-install-proxy
-sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.pythonhosted.org install/' quick-install-proxy
-sed -i -e "s/ansible-galaxy install/ansible-galaxy install --ignore-cert/" quick-install-proxy
+sed -e 's/sudo apt-get/sudo -E apt-get/' get-tinypilot.sh > get-tinypilot-proxied.sh
+sed -i -e 's/pip install/pip --trusted-host pypi.org --trusted-host files.pythonhosted.org install/' get-tinypilot-proxied.sh
+sed -i -e "s/ansible-galaxy install/ansible-galaxy install --ignore-cert/" get-tinypilot-proxied.sh
 ```
 3. Add the installation options to your TinyPilot `settings.yml` file:
 
@@ -100,8 +100,8 @@ TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
   sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
 ```
 
-4. Run `quick-install-proxy`
+4. Run `get-tinypilot-proxied.sh`
 
 ```bash
-quick-install-proxy && reboot
+get-tinypilot-proxied.sh && reboot
 ```

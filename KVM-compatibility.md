@@ -23,6 +23,7 @@ It's possible to "chain" TinyPilot together with another KVM. Some TinyPilot use
 | Vertiv       | AutoView 2020 | Yes | No | N/A |  | No |
 |SANWA |[SW-KVM4LUN](https://www.sanwa.co.jp/product/syohin.asp?code=SW-KVM4LUN)| Yes | Yes | Yes | KB works when Pi4 connects to USB port of KB, Mouse works when Pi4 connects to USB port of Mouse. | No |
 | PWAY        | [4-Port HDMI KVM Switch - PW-SH0401B](https://www.amazon.com/dp/B07VK3STG5?psc=1&ref=ppx_yo2ov_dt_b_product_details) | Yes | Yes | Yes | The TinyPilot is not booting up when plugging to KVM-switch.  Boot the TinyPilot first and plug the KVM-switch. Further testing will be carried. NOTE: looking alike Greathtek's product. | No |
+| IOGEAR     | 4-Port KVM - GCS1794 | Yes | Yes | Yes* | Hotkey switching works with a physical keyboard but may require a workaround if using the on-screen keyboard: [Discussion](https://forum.tinypilotkvm.com/-411/sending-ctrl-sequence-via-on-screen-keyboard) | No |
 
 ## Incompatible
 

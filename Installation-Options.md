@@ -46,9 +46,18 @@ If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/
 
 ```bash
 TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
+if [[ -f "${TINYPILOT_SETTINGS}" ]]; then
+  sudo sed --in-place \
+    --expression "/ustreamer_capture_device/d" \
+    --expression "/ustreamer_encoder/d" \
+    --expression "/ustreamer_format/d" \
+    --expression "/ustreamer_resolution/d" ${TINYPILOT_SETTINGS} && \
+    echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}"
+else 
   sudo useradd --create-home --system --user-group tinypilot && \
-  echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
-  sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+    echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
+    sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+fi
 ```
 
 2. Run the `get-tinypilot.sh` script:

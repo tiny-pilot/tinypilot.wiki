@@ -3,6 +3,8 @@ If better minds than mine notice anything amiss, hopefully they will correct it.
 
 **Important Note2** I quote Michael: "The one issue I see is that it requires manually editing nginx files. Those edits will get wiped out if the user uses the quick-install script to upgrade TinyPilot because TinyPilot expects to manage those files itself."
 
+Comment (icsy7867)- you could always just make nginx configs immutable!  They should persist and should not be able to be overwritten.
+
 It may be an idea to backup those files somewhere after you edit them.
 
 The notes below are what worked for me and are mainly copied direct from https://www.techrepublic.com/article/how-to-enable-ssl-on-nginx/

@@ -40,7 +40,7 @@ The Toshiba TC358743 is a chip that connects to the Pi's CSI bridge. It's more e
 
 TinyPilot has been tested to work with TC358743-based chips, but it requires [manual tweaks to the installation options](https://github.com/mtlynch/tinypilot/wiki/Installation-Options#example-tc358743-hdmi-to-csi-capture-chip).
 
-### C779
+### C779, C780, C790
 
 ![image](https://user-images.githubusercontent.com/7783288/91890550-a6a27600-ec5d-11ea-8ca4-1be3ca7eac1f.png)
 

@@ -5,8 +5,8 @@ As the name implies, the read-only filesystem makes it so that no writes to the 
 To enable read-only mode / overlay filesystem:
 
 1. `sudo raspi-config`
-1. Choose `7 - Advanced options`
-1. Choose `AB - Overlay FS`
+1. Choose `7 - Advanced options` _If you are using the pro version, select `4 Performance Options`_
+1. Choose `AB - Overlay FS` _If you are using the pro version, select `P3 Overlay File System Enable`_
 1. When prompted, "Would you like the overlay file system to be enabled?" choose **"Yes"**
 1. When prompted "Would you like the boot partition to be write-protected?" choose **"No"**
 1. Choose "Finish"

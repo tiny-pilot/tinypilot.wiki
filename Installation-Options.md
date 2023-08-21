@@ -13,31 +13,6 @@ Possible variables are available in:
 * [uStreamer settings](https://github.com/tiny-pilot/ansible-role-ustreamer/blob/master/defaults/main.yml)
 * [nginx settings](https://github.com/geerlingguy/ansible-role-nginx/blob/master/defaults/main.yml)
 
-### Example: custom resolution and release version
-
-Here's an example that installs TinyPilot with a desired capture resolution of 1280x720 and chooses the 1.0.2 version of TinyPilot.
-
-1. Add the installation options to your TinyPilot `settings.yml` file:
-
-```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
-  sudo useradd --create-home --system --user-group tinypilot && \
-  echo 'ustreamer_resolution: "1280x720"' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
-  echo 'tinypilot_repo_branch: "1.0.2"' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
-  sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
-```
-
-2. Run the `get-tinypilot.sh` script:
-
-```bash
-curl \
-  --silent \
-  --show-error \
-  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \
-    bash - && \
-  sudo reboot
-```
-
 ### Example: TC358743 HDMI to CSI capture chip
 
 If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/tiny-pilot/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options configure TinyPilot for that chip:

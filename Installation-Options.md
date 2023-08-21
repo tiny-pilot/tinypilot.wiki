@@ -40,23 +40,13 @@ curl \
 
 ### Example: TC358743 HDMI to CSI capture chip
 
-If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/tiny-pilot/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options optimize performance with that chip:
+If you're using a [Toshiba TC358743-based HDMI capture chip](https://github.com/tiny-pilot/tinypilot/wiki/HDMI-Capture-Devices#toshiba-tc358743-capture-devices), the following installation options configure TinyPilot for that chip:
 
-1. Add the installation options to your TinyPilot `settings.yml` file:
+1. Add the TC358743 overlay option to your TinyPilot `/boot/config.txt` file:
 
 ```bash
-TINYPILOT_SETTINGS="/home/tinypilot/settings.yml" && \
-if [[ -f "${TINYPILOT_SETTINGS}" ]]; then
-  sudo sed --in-place \
-    --expression "/ustreamer_capture_device/d" \
-    --expression "/ustreamer_encoder/d" \
-    --expression "/ustreamer_format/d" \
-    --expression "/ustreamer_resolution/d" ${TINYPILOT_SETTINGS} && \
-    echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}"
-else 
-  sudo useradd --create-home --system --user-group tinypilot && \
-    echo 'ustreamer_capture_device: tc358743' | sudo tee -a "${TINYPILOT_SETTINGS}" && \
-    sudo chown tinypilot:tinypilot "${TINYPILOT_SETTINGS}"
+if ! grep --silent '^dtoverlay=tc358743$' /boot/config.txt; then
+  echo 'dtoverlay=tc358743' | sudo tee --append /boot/config.txt
 fi
 ```
 

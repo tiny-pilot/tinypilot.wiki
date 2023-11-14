@@ -27,8 +27,9 @@ fi
 
 2. Run the `get-tinypilot.sh` script:
 
-```bash
-curl \
+```shell
+(sudo apt remove --yes tinypilot || true) && \
+  curl \
   --silent \
   --show-error \
   https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \

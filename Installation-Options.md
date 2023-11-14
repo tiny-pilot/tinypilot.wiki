@@ -27,13 +27,13 @@ fi
 
 2. Run the `get-tinypilot.sh` script:
 
-```shell
+```bash
 (sudo apt remove --yes tinypilot || true) && \
   curl \
-  --silent \
-  --show-error \
-  https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \
-    bash - && \
+    --silent \
+    --show-error \
+    https://raw.githubusercontent.com/tiny-pilot/tinypilot/master/get-tinypilot.sh | \
+      bash - && \
   sudo reboot
 ```
 

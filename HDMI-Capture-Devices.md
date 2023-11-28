@@ -34,6 +34,24 @@ TinyPilot's settings are configured by default for compatibility with the MacroS
 
 **Notes**: MS2109 chip has no cooling element attached. Claims to be USB 3.0 but is actually 2.0
 
+## MacroSilicon MS2130 capture devices
+
+The MacroSilicon MS2130 upgraded version of the MS2109 HDMI to USB converter chip. The MS2130 appeared on the market around 2023.
+
+TinyPilot's settings are configured by default for compatibility with the MacroSilicon MS2130-based devices, so they should work out of the box.
+
+### "USB 3.0 HDMI Video Capture", Black aluminum case, uncabled
+
+![m2130-shapeb](https://github.com/tiny-pilot/tinypilot/assets/88856877/06512184-095b-49ca-af10-7f933ea65949)
+
+![m2130-shapea](https://github.com/tiny-pilot/tinypilot/assets/88856877/d8b384ab-217f-425c-b8b7-462ba4e627ea)
+
+**Status**: Tested compatible (@db39)
+
+**Notes**: Appears to be available in different shapes. Actually USB 3.0 unlike some devices using the MS2109 chip. Supports 4K 30Hz input.
+
+**Issues**: The MacroSilicon MS2130 supports `yuyv` color mode. Unfortunately, [a bug in uStreamer](https://github.com/tiny-pilot/tinypilot/issues/1660) prevents `yuvv` mode from working.
+
 ## Toshiba TC358743 capture devices
 
 The Toshiba TC358743 is a chip that connects to the Pi's CSI bridge. It's more expensive than the MS2109, but it gives the user more fine-grained control over the output. Its capture has a [higher color fidelity](https://tinypilotkvm.com/blog/introducing-voyager#improved-video-capture) than the MS2019, and the hardware is more reliable.

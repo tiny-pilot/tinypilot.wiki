@@ -1,5 +1,7 @@
 The Pi Zero (W) is not officially supported by TinyPilot, but it offers a low-performance TinyPilot experience if your resources are limited.
 
+To install TinyPilot on a Pi Zero (W), follow the [Advanced installation steps](https://github.com/tiny-pilot/tinypilot/wiki/Installation-Options#forcing-installation) for forcing installation on unsupported system configurations.
+
 ## General suggestions
 
 * Do not enable the read-only filesystem since the overlay filesystem consumes too much memory leading to overall slower performance.

@@ -4,6 +4,18 @@ For a simple installation/upgrade of TinyPilot, see the [instructions in the mai
 
 ## Advanced installation
 
+### Forcing installation
+
+Simple installation restricts installation to only officially supported configurations of hardware and software.
+
+If you'd like to try and install TinyPilot on different hardware or a different operating system, you can force installation by setting the `FORCE_INSTALL` environment variable before [running the Simple installation](https://github.com/tiny-pilot/tinypilot?tab=readme-ov-file#simple-installation) commands:
+
+```bash
+export FORCE_INSTALL=1
+```
+
+### Configuration options
+
 To choose configuration options for the install, specify them in the `/home/tinypilot/settings.yml` file.
 These settings would persist on every update too.
 

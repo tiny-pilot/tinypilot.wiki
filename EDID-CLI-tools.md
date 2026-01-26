@@ -37,5 +37,5 @@ sudo get-edid --quiet | edid-decode
 Decode an EDID from a binary file:
 
 ```bash
-decode-edid < edid.bin
+edid-decode < edid.bin
 ```
